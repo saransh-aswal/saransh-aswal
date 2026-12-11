@@ -5,16 +5,6 @@ I'm a **B.Tech Computer Science & Engineering (Cybersecurity)** student passiona
 
 I specialize in **Local LLM Orchestration (Ollama/Hermes)**, **full-duplex WebSocket streaming**, **parallelized cryptanalysis**, and **hardware-level firmware security**. Currently diving deeper into **System Architecture, Side-Channel Analysis, High-Performance Networking and Reverse Hardware Engineering**.
 
----
-
-## 🚀 Featured Engineering Systems
-
-* 🧠 **Project Maya (Real-Time Local AI Assistant & Holographic HUD):** Engineered a privacy-first, locally hosted voice AI agent in Python using full-duplex **WebSockets**, **Ollama (Hermes LLM)**, bidirectional **STT/TTS audio pipelines**, and **SQLite** state sync—achieving **`<400ms` local response latency** and **100% offline data privacy**.
-* 🔐 **VaultCracker (Multi-Threaded Mutation-Based Decryption Engine):** Built a parallelized Python cryptanalysis utility using `multiprocessing` and `concurrent.futures` with dynamic wordlist mutation heuristics (leetspeak, prefix/suffix injection, case toggling), delivering a **`3.5x` (`250%+`) throughput speedup** across `1,000+` test archives.
-* 📡 **Embedded Security Suite (Ultrasonic Radar & RFID Access Control):** Programmed **Embedded C/C++** microcontroller firmware for 180° real-time ultrasonic spatial mapping (`95%` accuracy) paired with SPI-based RFID authentication (`0%` false-accept rate).
-
----
-
 ## 🛠️ Tech Arsenal
 
 ### 🤖 AI Agents, LLMs & Real-Time Pipelines

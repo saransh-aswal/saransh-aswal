@@ -54,8 +54,8 @@ I specialize in **Local LLM Orchestration (Ollama/Hermes)**, **full-duplex WebSo
 ---
 
 ### 📫 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saransh-aswal)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](saranshaswal.dev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saransh-aswal-475b98380)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saranshaswal.dev@gmail.com)
 
 ---
 *"Building systems that think fast, run locally, and stay secure."*

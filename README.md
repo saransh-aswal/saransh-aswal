@@ -1,7 +1,7 @@
 # Hi there, I'm Saransh Aswal 👋
 ### AI, Backend & Cybersecurity Builder | Shipping Low-Latency Systems & Security Tooling
 
-I'm a **B.Tech Computer Science & Engineering (Cybersecurity)** student at **UPES** passionate about moving beyond basic API wrappers to engineer **real-time local AI agents**, **asynchronous Python backends**, **multi-threaded security utilities**, and **embedded hardware systems**.
+I'm a **B.Tech Computer Science & Engineering (Cybersecurity)** student passionate about moving beyond basic API wrappers to engineer **real-time local AI agents**, **asynchronous Python backends**, **multi-threaded security utilities**, and **embedded hardware systems**.
 
 I specialize in **Local LLM Orchestration (Ollama/Hermes)**, **full-duplex WebSocket streaming**, **parallelized cryptanalysis**, and **hardware-level firmware security**. Currently diving deeper into **System Architecture, Side-Channel Analysis, and High-Performance Networking**.
 
